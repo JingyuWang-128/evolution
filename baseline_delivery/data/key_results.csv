@@ -1,0 +1,6 @@
+﻿dataset,best_experiment,best_algorithm,best_seed,best_distance,best_time_sec,best_mean_experiment,best_mean_distance,best_mean_time_sec,note
+berlin52,Ablation_GA_SA,ga_sa,0,7544.365901904088,14.010705799999414,Ablation_GA_SA,7544.365901904089,15.015455833335485,"Ablation_GA_SA, Hybrid_GA_SA_2opt and SA tie on mean; 2-opt stage brought no additional gain here."
+eil51,Ablation_GA_SA,ga_sa,2,430.244021857754,15.591284800000722,Ablation_GA_SA,436.62650371806365,15.015994766668882,"GA+SA is the strongest baseline on small instances."
+st70,Ablation_GA_SA,ga_sa,2,684.4538440976602,22.30882449998171,Ablation_GA_SA,687.4967632693966,21.643267833336722,"GA+SA stays best on medium-size instances."
+kroA100,SimulatedAnnealing,sa,2,21471.056124980667,19.533219700009795,SimulatedAnnealing,21716.245012655858,20.08590349999334,"Pure SA beats GA-prefixed hybrids on this larger instance while keeping lower runtime."
+pr124,SimulatedAnnealing,sa,2,59520.55673594427,21.43863849999616,SimulatedAnnealing,60048.166348808285,23.638671966667363,"Pure SA is the most stable and strongest baseline on the largest tested instance."

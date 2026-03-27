@@ -1,0 +1,174 @@
+{
+  "num_runs": 60,
+  "datasets": [
+    "berlin52"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "strict_datasets": true,
+  "summary": {
+    "berlin52::RandomSearch": {
+      "runs": 3,
+      "best_min": 23399.414674551306,
+      "best_mean": 23676.875716823968,
+      "best_std": 367.0523313029159,
+      "time_mean": 0.22846156666249348,
+      "time_std": 0.033554004958058464
+    },
+    "berlin52::NearestNeighbor": {
+      "runs": 3,
+      "best_min": 8182.191555725674,
+      "best_mean": 8182.191555725674,
+      "best_std": 0.0,
+      "time_mean": 0.02211013332513782,
+      "time_std": 0.007081552476382896
+    },
+    "berlin52::TwoOpt": {
+      "runs": 3,
+      "best_min": 8182.191555725674,
+      "best_mean": 8182.191555725674,
+      "best_std": 0.0,
+      "time_mean": 0.044558766666644566,
+      "time_std": 0.006887890005835633
+    },
+    "berlin52::SimulatedAnnealing": {
+      "runs": 3,
+      "best_min": 7544.36590190409,
+      "best_mean": 7544.36590190409,
+      "best_std": 0.0,
+      "time_mean": 10.461287400006162,
+      "time_std": 0.5401846708071434
+    },
+    "berlin52::GA": {
+      "runs": 3,
+      "best_min": 9701.400060670832,
+      "best_mean": 10225.247293442486,
+      "best_std": 461.0648749944768,
+      "time_mean": 7.450004533340689,
+      "time_std": 0.2831936103429289
+    },
+    "berlin52::Ablation_GA_SA": {
+      "runs": 3,
+      "best_min": 7544.365901904087,
+      "best_mean": 7686.223981910606,
+      "best_std": 245.70540203545994,
+      "time_mean": 17.492838933326613,
+      "time_std": 0.14657645130025818
+    },
+    "berlin52::Ablation_GA_2opt": {
+      "runs": 3,
+      "best_min": 8203.051772897006,
+      "best_mean": 8332.994881915001,
+      "best_std": 177.56765687629573,
+      "time_mean": 7.53660310000608,
+      "time_std": 0.33700745902774804
+    },
+    "berlin52::Hybrid_GA_SA_2opt": {
+      "runs": 3,
+      "best_min": 7544.365901904087,
+      "best_mean": 7686.223981910606,
+      "best_std": 245.70540203545994,
+      "time_mean": 17.841135066662293,
+      "time_std": 0.5474310601511488
+    },
+    "berlin52::GA_Tournament_OX_Swap": {
+      "runs": 3,
+      "best_min": 9382.678923620242,
+      "best_mean": 9784.754764671006,
+      "best_std": 471.10850025438555,
+      "time_mean": 7.41111506667221,
+      "time_std": 0.10060861775174869
+    },
+    "berlin52::GA_Roulette_PMX_Inversion": {
+      "runs": 3,
+      "best_min": 8215.212065841306,
+      "best_mean": 8278.1074006316,
+      "best_std": 55.6518607190006,
+      "time_mean": 3.3970839000151805,
+      "time_std": 0.10881577132898984
+    },
+    "berlin52::GA_Tournament_CX_Swap": {
+      "runs": 3,
+      "best_min": 10379.824442934585,
+      "best_mean": 10773.487423714181,
+      "best_std": 542.3529670953077,
+      "time_mean": 4.869430933341694,
+      "time_std": 0.05185465926005192
+    },
+    "berlin52::GA_Param_Pop80": {
+      "runs": 3,
+      "best_min": 9503.084157006173,
+      "best_mean": 10659.247238340673,
+      "best_std": 1096.4911830877468,
+      "time_mean": 5.854696533341969,
+      "time_std": 0.02324469662063644
+    },
+    "berlin52::GA_Param_Pop120": {
+      "runs": 3,
+      "best_min": 8017.967086158299,
+      "best_mean": 9480.167135744228,
+      "best_std": 1583.6365335005842,
+      "time_mean": 9.404647066655647,
+      "time_std": 0.09335104270211979
+    },
+    "berlin52::GA_Param_Pop200": {
+      "runs": 3,
+      "best_min": 8861.013836222359,
+      "best_mean": 9648.576623170253,
+      "best_std": 692.7715952377062,
+      "time_mean": 16.43993509999321,
+      "time_std": 0.6868183625478872
+    },
+    "berlin52::GA_Param_Mut0.02": {
+      "runs": 3,
+      "best_min": 9885.61229875846,
+      "best_mean": 10665.330735361164,
+      "best_std": 788.4023971209224,
+      "time_mean": 7.277834200009238,
+      "time_std": 0.12813262803132294
+    },
+    "berlin52::GA_Param_Mut0.05": {
+      "runs": 3,
+      "best_min": 9701.400060670832,
+      "best_mean": 10225.247293442486,
+      "best_std": 461.0648749944768,
+      "time_mean": 7.333130766666727,
+      "time_std": 0.13134099589216655
+    },
+    "berlin52::GA_Param_Mut0.1": {
+      "runs": 3,
+      "best_min": 9209.99585661276,
+      "best_mean": 9493.786987923137,
+      "best_std": 262.9693673238693,
+      "time_mean": 7.520161566673778,
+      "time_std": 0.44649385994336394
+    },
+    "berlin52::GA_Param_Elite0.05": {
+      "runs": 3,
+      "best_min": 10394.446548974449,
+      "best_mean": 10980.541160476654,
+      "best_std": 507.94705600590413,
+      "time_mean": 7.9193898000036524,
+      "time_std": 0.34535019880736545
+    },
+    "berlin52::GA_Param_Elite0.1": {
+      "runs": 3,
+      "best_min": 9701.400060670832,
+      "best_mean": 10225.247293442486,
+      "best_std": 461.0648749944768,
+      "time_mean": 7.193231633330773,
+      "time_std": 0.2494414941791692
+    },
+    "berlin52::GA_Param_Elite0.2": {
+      "runs": 3,
+      "best_min": 8784.046523026034,
+      "best_mean": 10176.74785103029,
+      "best_std": 1269.3081280437768,
+      "time_mean": 6.463698633335298,
+      "time_std": 0.16036463720051067
+    }
+  }
+}

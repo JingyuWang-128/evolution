@@ -1,0 +1,50 @@
+{
+  "created_at": "2026-03-26 20:20:57",
+  "output_root": "D:\\project\\GA\\outputs\\baseline_full_20260326_195429",
+  "strict_datasets": true,
+  "dataset_metadata": {
+    "berlin52": {
+      "dataset": "berlin52",
+      "source": "local_file",
+      "strict": true,
+      "path": "D:\\project\\GA\\datasets\\berlin52.tsp"
+    },
+    "eil51": {
+      "dataset": "eil51",
+      "source": "local_file",
+      "strict": true,
+      "path": "D:\\project\\GA\\datasets\\eil51.tsp"
+    },
+    "st70": {
+      "dataset": "st70",
+      "source": "local_file",
+      "strict": true,
+      "path": "D:\\project\\GA\\datasets\\st70.tsp"
+    },
+    "kroA100": {
+      "dataset": "kroA100",
+      "source": "local_file",
+      "strict": true,
+      "path": "D:\\project\\GA\\datasets\\kroA100.tsp"
+    },
+    "pr124": {
+      "dataset": "pr124",
+      "source": "local_file",
+      "strict": true,
+      "path": "D:\\project\\GA\\datasets\\pr124.tsp"
+    }
+  },
+  "spec_count": 8,
+  "datasets": [
+    "berlin52",
+    "eil51",
+    "st70",
+    "kroA100",
+    "pr124"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ]
+}
